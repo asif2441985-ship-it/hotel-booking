@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Booking Platform",
+  "description": "An elegant, full-featured hotel search, exploration, and room reservation platform. Features interactive filters, dynamic rates calculator, room galleries, verified user reviews, and elegant passport booking passes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
